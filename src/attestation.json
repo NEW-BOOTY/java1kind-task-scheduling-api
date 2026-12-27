@@ -1,0 +1,9 @@
+{
+  "schema": "domain-intelligent-api-attestation-v2",
+  "domain_id": "task_scheduling",
+  "content_hash": "e715c41b22340f6bae453abe92a85f65897da7974e3691273cd8856c96334508",
+  "generation_method": "DETERMINISTIC_SPEC_COMPILER",
+  "uniqueness_classification": "FUNCTIONALLY_DISTINCT",
+  "generated_at": "2026-11-25T12:14:39.414743+00:00",
+  "copyright": "Copyright \u00a9 Devin B. Royal. All Rights Reserved."
+}

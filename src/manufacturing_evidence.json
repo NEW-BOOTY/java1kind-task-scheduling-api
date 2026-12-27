@@ -1,0 +1,13 @@
+{
+  "domain_id": "task_scheduling",
+  "output_dir": "/Volumes/INTELLECTUAL-PROPERTY/*Mini-api/products/task_scheduling",
+  "source_lines": 357,
+  "content_hash": "e715c41b22340f6bae453abe92a85f65897da7974e3691273cd8856c96334508",
+  "operations": 9,
+  "entities": 1,
+  "generation_method": "DETERMINISTIC_SPEC_COMPILER",
+  "status": "GENERATED",
+  "syntax_check": "PASS",
+  "manufacturing_duration_seconds": 1.74,
+  "manufactured_at": "2026-11-25T12:14:41.129909+00:00"
+}

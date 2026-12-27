@@ -1,0 +1,41 @@
+{
+  "domain_id": "task_scheduling",
+  "version": "1.0.0",
+  "title": "Task Scheduling and Prioritization API",
+  "business_purpose": "Register tasks with dependencies and deadlines, detect circular dependencies, compute priority scores, track execution state with bounded retry policies.",
+  "operations": [
+    "create_task",
+    "schedule_task",
+    "start_task",
+    "complete_task",
+    "fail_task",
+    "cancel_task",
+    "get_task",
+    "list_tasks",
+    "check_dependencies"
+  ],
+  "entities": [
+    "Task"
+  ],
+  "business_invariants": [
+    "circular dependencies are rejected at creation",
+    "task cannot run until all dependencies are completed",
+    "retry_count never exceeds max_retries",
+    "completed and cancelled tasks are immutable",
+    "tenant isolation enforced"
+  ],
+  "acceptance_criteria": [
+    "Create task with no deps -> status=pending",
+    "Create task with circular dependency -> CIRCULAR_DEPENDENCY",
+    "Schedule task with incomplete dependency -> DEPENDENCY_NOT_COMPLETED",
+    "Fail task with retries remaining -> retry_count++, status=pending",
+    "Fail task with no retries remaining -> status=failed",
+    "Complete task -> immutable thereafter"
+  ],
+  "generation_method": "DETERMINISTIC_SPEC_COMPILER",
+  "compiler_version": "1.0.0",
+  "content_hash": "e715c41b22340f6bae453abe92a85f65897da7974e3691273cd8856c96334508",
+  "generated_at": "2026-11-25T12:14:39.402100+00:00",
+  "uniqueness_classification": "FUNCTIONALLY_DISTINCT",
+  "copyright": "Copyright \u00a9 Devin B. Royal. All Rights Reserved."
+}
